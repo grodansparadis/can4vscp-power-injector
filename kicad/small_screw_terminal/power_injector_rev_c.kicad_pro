@@ -255,7 +255,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "B"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -485,6 +485,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -676,7 +677,7 @@
         "uuid": "47bd3032-e417-4aa5-813e-5d6dc8479352"
       }
     ],
-    "used_designators": "R4,J1,J8-9,#PWR27-28",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

@@ -3010,6 +3010,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "Rev B"
+		(at 136.59 111.71 0)
+		(layer "F.SilkS")
+		(uuid "ecc03a84-18c2-4e44-9039-6d6b6109a3eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Termination"
 		(at 168.92 99.22 0)
 		(layer "F.SilkS")

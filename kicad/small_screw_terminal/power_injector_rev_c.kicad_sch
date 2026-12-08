@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "47bd3032-e417-4aa5-813e-5d6dc8479352")
 	(paper "User" 309.347 218.491)
+	(title_block
+		(date "2026-05-28")
+		(rev "B")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
@@ -2872,7 +2876,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b469669-f9c0-4ece-a1de-aac6c828e4ca")
-		(property "Reference" "F3"
+		(property "Reference" "F1"
 			(at 110.2614 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2936,7 +2940,7 @@
 		(instances
 			(project "power_injector_rev_c"
 				(path "/47bd3032-e417-4aa5-813e-5d6dc8479352"
-					(reference "F3")
+					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -3034,7 +3038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8888dc68-4e76-41d1-b662-b1ab34bb30d2")
-		(property "Reference" "R4"
+		(property "Reference" "R2"
 			(at 173.7614 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3098,7 +3102,7 @@
 		(instances
 			(project "power_injector_rev_c"
 				(path "/47bd3032-e417-4aa5-813e-5d6dc8479352"
-					(reference "R4")
+					(reference "R2")
 					(unit 1)
 				)
 			)
