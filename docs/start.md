@@ -8,10 +8,8 @@ AB](http://www.grodansparadis.com),
 
 ![Accra](/accra6.png)
 
-This documentation is for the [Accra
-module](http://www.grodansparadis.com/accra/accra.html). The module is
-available for international purchase from the
-[FrogShop](http://www.frogshop.se).
+This documentation is for the [Power Injector
+module](https://github.com/grodansparadis/can4vscp-power-injector).
 
   - [Introduction](Introduction)
   - [Getting Started](Getting%20Started)
