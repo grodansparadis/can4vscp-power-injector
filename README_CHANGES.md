@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Documentation: replaced dead links
 - Corrected spelling in documentation, MDF and comments, the CAN4VSCP bus name and mailto links.
 - Named LEDS and termination on silcscreen (3593b76)
 
