@@ -4,3 +4,5 @@
 * [Setup](./connecting.md)
 * [faq](./faq.md)
 * [Document History](./history.md)
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/can4vscp-power-injector/releases/download/docs-latest/can4vscp-power-injector.pdf)

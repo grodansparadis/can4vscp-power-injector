@@ -67,3 +67,6 @@
 /eagle_big/*.s#9
 
 kicad/big/power_injector_rev_c-backups
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/can4vscp-power-injector.pdf

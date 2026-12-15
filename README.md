@@ -50,3 +50,10 @@ You can buy a ready made module from [Grodans Paradis](http://www.grodansparadis
   * [VSCP Documentation site](https://docs.vscp.org/)
   * [VSCP Wiki](https://github.com/grodansparadis/vscp/wiki)
 
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[can4vscp-power-injector.pdf](https://github.com/grodansparadis/can4vscp-power-injector/releases/download/docs-latest/can4vscp-power-injector.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).
